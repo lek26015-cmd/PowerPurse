@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Purse Infographic</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Thai Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #EEE8DF; /* Cream */
+            color: #1F2937;
+        }
+        .deep-ocean-bg {
+            background-color: #2C365A;
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom scrollbar for nav if needed */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .cost-line::before {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 6px;
+            bottom: 6px;
+            width: 2px;
+            background-color: #e5e7eb;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header Section -->
+    <header class="py-8 px-4 text-center shadow-lg relative overflow-hidden text-white deep-ocean-bg">
+        <!-- Background Pattern -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <svg width="100%" height="100%">
+                <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                </pattern>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <div class="flex items-center justify-center mb-4">
+                <div class="w-16 h-16 rounded-full bg-white text-[#2C365A] flex items-center justify-center text-2xl font-bold shadow-xl border-4 border-blue-200">
+                    PP
+                </div>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-2 tracking-wide">Power Purse</h1>
+            <p class="text-xl md:text-2xl font-light opacity-90">Power Bank + เครื่องบันทึกเสียงอัจฉริยะ</p>
+            <div class="mt-6 inline-flex bg-white/10 rounded-full px-6 py-2 backdrop-blur-sm border border-white/20">
+                <span class="flex items-center gap-2 text-sm md:text-base">
+                    <i data-lucide="zap" class="text-yellow-300 w-5 h-5"></i> นวัตกรรมเพื่อชีวิตนักศึกษาที่ง่ายขึ้น
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm p-4 flex justify-center">
+        <div class="flex space-x-2 md:space-x-4 overflow-x-auto w-full max-w-lg justify-center p-1 rounded-xl bg-gray-100/50 hide-scrollbar">
+            <button onclick="switchTab('product')" id="btn-product" class="flex-1 py-2 px-4 rounded-lg text-sm font-medium transition-all duration-200 flex items-center justify-center gap-2 whitespace-nowrap bg-white shadow-md text-[#2C365A]">
+                <i data-lucide="smartphone" class="w-4 h-4"></i> สินค้า & ดีไซน์
+            </button>
+            <button onclick="switchTab('business')" id="btn-business" class="flex-1 py-2 px-4 rounded-lg text-sm font-medium transition-all duration-200 flex items-center justify-center gap-2 whitespace-nowrap text-gray-500 hover:text-gray-700">
+                <i data-lucide="file-text" class="w-4 h-4"></i> โมเดลธุรกิจ
+            </button>
+            <button onclick="switchTab('financial')" id="btn-financial" class="flex-1 py-2 px-4 rounded-lg text-sm font-medium transition-all duration-200 flex items-center justify-center gap-2 whitespace-nowrap text-gray-500 hover:text-gray-700">
+                <i data-lucide="dollar-sign" class="w-4 h-4"></i> การเงิน & ราคา
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="max-w-5xl mx-auto p-4 md:p-8 pb-20 w-full flex-grow">
+
+        <!-- PRODUCT TAB -->
+        <div id="tab-product" class="space-y-8 fade-in">
+            <!-- Core Features Grid -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                    <div class="mb-4 p-3 bg-gray-50 rounded-full">
+                        <i data-lucide="battery" class="text-green-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2 text-gray-800">Power Bank</h3>
+                    <p class="text-gray-600 text-sm">แบตเตอรี่สำรองคุณภาพสูง มาตรฐานโรงงานแบตเตอรี่ มข.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                    <div class="mb-4 p-3 bg-gray-50 rounded-full">
+                        <i data-lucide="mic" class="text-red-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2 text-gray-800">Voice Recorder</h3>
+                    <p class="text-gray-600 text-sm">เครื่องบันทึกเสียงคุณภาพสูง ตัดเสียงรบกวนด้วยไมค์ MEMS</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                    <div class="mb-4 p-3 bg-gray-50 rounded-full">
+                        <i data-lucide="file-text" class="text-blue-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2 text-gray-800">AI Note</h3>
+                    <p class="text-gray-600 text-sm">แปลงเสียงเป็นข้อความและสรุปให้อัตโนมัติ (Speech-to-Text)</p>
+                </div>
+            </div>
+
+            <!-- UX/UI Section -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 flex items-center gap-2 text-gray-800">
+                    <i data-lucide="palette" class="text-purple-500"></i> การออกแบบ (UX/UI)
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-semibold text-lg mb-3 text-gray-700">Concept & Mood</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0"></span>ดีไซน์สวยล้ำ แฟชั่น พกพาสะดวก น้ำหนักเบา</li>
+                            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0"></span>โลโก้ "PP" สื่อถึงความฉลาด น่าเชื่อถือ ทันสมัย</li>
+                            <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-400 mt-2 flex-shrink-0"></span>ตอบโจทย์ทั้งคนทั่วไปและผู้พิการทางการได้ยิน</li>
+                        </ul>
+                        
+                        <div class="mt-6">
+                            <h4 class="font-medium text-sm text-gray-500 mb-2 uppercase tracking-wider">Color Palette</h4>
+                            <div class="flex gap-4">
+                                <div class="flex flex-col items-center">
+                                    <div class="w-16 h-16 rounded-full shadow-md mb-2 bg-[#EEE8DF]"></div>
+                                    <span class="text-xs font-bold text-gray-700">Cream</span>
+                                    <span class="text-[10px] text-gray-400">#EEE8DF</span>
+                                </div>
+                                <div class="flex flex-col items-center">
+                                    <div class="w-16 h-16 rounded-full shadow-md mb-2 bg-[#C4BCB0]"></div>
+                                    <span class="text-xs font-bold text-gray-700">Beige</span>
+                                    <span class="text-[10px] text-gray-400">#C4BCB0</span>
+                                </div>
+                                <div class="flex flex-col items-center">
+                                    <div class="w-16 h-16 rounded-full shadow-md mb-2 bg-[#2C365A]"></div>
+                                    <span class="text-xs font-bold text-gray-700">Deep Ocean</span>
+                                    <span class="text-[10px] text-gray-400">#2C365A</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 rounded-xl p-5 border border-gray-200">
+                        <h3 class="font-semibold text-lg mb-3 text-gray-700 flex items-center gap-2">
+                            <i data-lucide="globe" class="w-5 h-5"></i> Software Features
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="bg-white p-3 rounded-lg shadow-sm flex gap-3 items-center">
+                                <div class="bg-red-100 p-2 rounded-full text-red-600 flex-shrink-0"><i data-lucide="mic" class="w-5 h-5"></i></div>
+                                <div>
+                                    <div class="font-medium">รายการเสียงทั้งหมด</div>
+                                    <div class="text-xs text-gray-500">จัดการไฟล์เสียงได้ง่าย</div>
+                                </div>
+                            </div>
+                            <div class="bg-white p-3 rounded-lg shadow-sm flex gap-3 items-center">
+                                <div class="bg-blue-100 p-2 rounded-full text-blue-600 flex-shrink-0"><i data-lucide="globe" class="w-5 h-5"></i></div>
+                                <div>
+                                    <div class="font-medium">แปลภาษา</div>
+                                    <div class="text-xs text-gray-500">ฟังก์ชันแปลภาษาในตัว</div>
+                                </div>
+                            </div>
+                            <div class="bg-white p-3 rounded-lg shadow-sm flex gap-3 items-center">
+                                <div class="bg-green-100 p-2 rounded-full text-green-600 flex-shrink-0"><i data-lucide="users" class="w-5 h-5"></i></div>
+                                <div>
+                                    <div class="font-medium">Community Sharing</div>
+                                    <div class="text-xs text-gray-500">แชร์สรุปโน้ตเป็นสาธารณะ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Variants -->
+            <div class="grid md:grid-cols-3 gap-4">
+                <div class="bg-white p-4 rounded-xl shadow-sm text-center border-t-4 border-gray-300">
+                    <h3 class="font-bold text-lg mb-1">Standard</h3>
+                    <p class="text-sm text-gray-500">สีพื้นเรียบๆ (ขาว, ดำ, ชมพู)</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-sm text-center border-t-4 border-pink-400">
+                    <h3 class="font-bold text-lg mb-1">Custom Made</h3>
+                    <p class="text-sm text-gray-500">ลูกค้าออกแบบลายได้เอง</p>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-sm text-center border-t-4 border-orange-500">
+                    <h3 class="font-bold text-lg mb-1">Limited Edition</h3>
+                    <p class="text-sm text-gray-500">ลายเซียมซีศาลเจ้าพ่อมอดินแดง (กล่องสุ่ม)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BUSINESS TAB -->
+        <div id="tab-business" class="space-y-6 hidden fade-in">
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">Business Model Canvas</h2>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Value Proposition -->
+                    <div class="lg:col-span-3 bg-blue-50 border border-blue-100 p-4 rounded-xl">
+                        <h3 class="font-bold text-blue-800 mb-2 flex items-center gap-2"><i data-lucide="zap" class="w-5 h-5"></i> Value Proposition</h3>
+                        <p class="text-sm text-gray-700 leading-relaxed">
+                            เป็นนวัตกรรม 3-in-1 (Power Bank + Recorder + AI Note) เจ้าแรกที่รวมกันในราคาที่นักศึกษาจับต้องได้ (ถูกกว่าแยกซื้อ) ดีไซน์ล้ำเน้นความเป็น มข. และมั่นใจได้ด้วยมาตรฐานโรงงานแบตเตอรี่ มข.
+                        </p>
+                    </div>
+
+                    <!-- Cards Function -->
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center gap-2 text-sm uppercase tracking-wide">
+                            <span class="text-blue-600"><i data-lucide="users" class="w-4 h-4"></i></span> Key Partners
+                        </h3>
+                        <ul class="space-y-1">
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> โรงงานแบตเตอรี่ มข.</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> โรงงานผลิตเคส</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Cloud (Google/AWS)</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> บริษัทไมค์ MEMS</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center gap-2 text-sm uppercase tracking-wide">
+                            <span class="text-blue-600"><i data-lucide="cpu" class="w-4 h-4"></i></span> Key Activities
+                        </h3>
+                        <ul class="space-y-1">
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> ออกแบบวงจร Power Bank & Audio ADC</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> ทำ Prototype (3D Print + PCB)</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> พัฒนา Mobile App + AI Model</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Marketing (TikTok/Influencers)</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center gap-2 text-sm uppercase tracking-wide">
+                            <span class="text-blue-600"><i data-lucide="shopping-bag" class="w-4 h-4"></i></span> Key Resources
+                        </h3>
+                        <ul class="space-y-1">
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> โรงงานแบตเตอรี่ มข.</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> ทีม Hardware/Firmware/App/AI</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Cloud Server</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> ไมค์ MEMS คุณภาพสูง</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center gap-2 text-sm uppercase tracking-wide">
+                            <span class="text-blue-600"><i data-lucide="users" class="w-4 h-4"></i></span> Customer Segments
+                        </h3>
+                        <ul class="space-y-1">
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> นักศึกษามหาวิทยาลัย</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> นักวิจัย / พนักงานออฟฟิศ</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> นักข่าว / Content Creator</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> ผู้บกพร่องทางการได้ยิน / LD</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center gap-2 text-sm uppercase tracking-wide">
+                            <span class="text-blue-600"><i data-lucide="shield-check" class="w-4 h-4"></i></span> Customer Relationships
+                        </h3>
+                        <ul class="space-y-1">
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> รับประกัน 1 ปี</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Community Note-Sharing</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> แจ้งเตือนสถานะอัตโนมัติ</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Service & Support</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center gap-2 text-sm uppercase tracking-wide">
+                            <span class="text-blue-600"><i data-lucide="globe" class="w-4 h-4"></i></span> Channels
+                        </h3>
+                        <ul class="space-y-1">
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Facebook Page</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Instagram</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> Line Official Account</li>
+                            <li class="text-xs md:text-sm text-gray-600 flex items-start"><span class="mr-2 text-blue-400">•</span> ขายแบบ Pre-order</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FINANCIAL TAB -->
+        <div id="tab-financial" class="space-y-6 hidden fade-in">
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Revenue Streams -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-green-100">
+                    <h2 class="text-xl font-bold mb-4 text-green-700 flex items-center gap-2">
+                        <i data-lucide="dollar-sign" class="w-6 h-6"></i> Revenue Streams
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                            <div>
+                                <div class="font-bold text-gray-800">Hardware Revenue</div>
+                                <div class="text-xs text-gray-500">ขายตัวเครื่อง</div>
+                            </div>
+                            <div class="text-xl font-bold text-green-600">&lt; 1,000 บาท</div>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                            <div>
+                                <div class="font-bold text-gray-800">Subscription (Pro)</div>
+                                <div class="text-xs text-gray-500">AI Transcription</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="font-bold text-green-600">69-99 บาท/เดือน</div>
+                                <div class="text-xs text-green-600">699 บาท/ปี</div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                            <div>
+                                <div class="font-bold text-gray-800">Custom Case</div>
+                                <div class="text-xs text-gray-500">สั่งทำเคสพิเศษ</div>
+                            </div>
+                            <div class="text-xl font-bold text-green-600">Custom Price</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cost Structure -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-red-100">
+                    <h2 class="text-xl font-bold mb-4 text-red-700 flex items-center gap-2">
+                        <i data-lucide="dollar-sign" class="w-6 h-6"></i> Cost Structure
+                    </h2>
+                    <p class="text-sm text-gray-500 mb-4">งบประมาณรวม 150,000 บาท</p>
+                    
+                    <div class="space-y-4 relative pl-2 cost-line">
+                        <!-- Item 1 -->
+                        <div class="relative pl-6">
+                            <div class="absolute left-0.5 top-1.5 w-3 h-3 bg-red-400 rounded-full border-2 border-white z-10"></div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-bold text-gray-800">Hardware Prototype</h4>
+                                <span class="font-bold text-red-600 bg-red-50 px-2 py-0.5 rounded text-sm">70,000 บ.</span>
+                            </div>
+                            <p class="text-xs text-gray-500">ชิ้นส่วน, PCB, 3D Print, แบตเตอรี่, ไมค์ MEMS, ค่าแรงทีมช่าง</p>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="relative pl-6">
+                            <div class="absolute left-0.5 top-1.5 w-3 h-3 bg-red-400 rounded-full border-2 border-white z-10"></div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-bold text-gray-800">Software & AI</h4>
+                                <span class="font-bold text-red-600 bg-red-50 px-2 py-0.5 rounded text-sm">50,000 บ.</span>
+                            </div>
+                            <p class="text-xs text-gray-500">พัฒนาแอปเบื้องต้น, ระบบ Speech-to-Text (ASR)</p>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="relative pl-6">
+                            <div class="absolute left-0.5 top-1.5 w-3 h-3 bg-red-400 rounded-full border-2 border-white z-10"></div>
+                            <div class="flex justify-between items-start mb-1">
+                                <h4 class="font-bold text-gray-800">Testing & Marketing</h4>
+                                <span class="font-bold text-red-600 bg-red-50 px-2 py-0.5 rounded text-sm">15,000 บ.</span>
+                            </div>
+                            <p class="text-xs text-gray-500">Beta test, Video Prototype, Ads</p>
+                        </div>
+                        <div class="text-right text-xs text-gray-400 pr-2">*ตัวเลขโดยประมาณ</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Marketing Hint -->
+            <div class="bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl p-6 text-white text-center shadow-lg">
+                <h3 class="text-xl font-bold mb-2">จุดเด่นทางการตลาด</h3>
+                <p class="opacity-90 max-w-2xl mx-auto">
+                    เจาะกลุ่ม Gen Z และ Gen Y ด้วยกลยุทธ์ Influencer Review (Real User) และราคาที่เข้าถึงง่ายกว่าคู่แข่งในตลาดที่ขายแยกชิ้น
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 text-gray-500 text-sm">
+        <p>© 2024 Power Purse Project Summary</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initial icon render
+        lucide.createIcons();
+
+        function switchTab(tabName) {
+            // Define all tab IDs and Button IDs
+            const tabs = ['product', 'business', 'financial'];
+            
+            tabs.forEach(tab => {
+                const content = document.getElementById(`tab-${tab}`);
+                const button = document.getElementById(`btn-${tab}`);
+                
+                if (tab === tabName) {
+                    // Show Content
+                    content.classList.remove('hidden');
+                    // Active Button Style
+                    button.classList.remove('text-gray-500', 'hover:text-gray-700');
+                    button.classList.add('bg-white', 'shadow-md', 'text-[#2C365A]');
+                } else {
+                    // Hide Content
+                    content.classList.add('hidden');
+                    // Inactive Button Style
+                    button.classList.remove('bg-white', 'shadow-md', 'text-[#2C365A]');
+                    button.classList.add('text-gray-500', 'hover:text-gray-700');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
